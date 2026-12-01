@@ -2,7 +2,7 @@
 
 ## About the Project
 This is a beginner data cleaning project using Python and pandas to prepare an HR dataset for analysis. The goal was to identify data quality issues, clean the data where appropriate, and validate the results.
-
+NOTE: Please use this link if you face issues with loading Jupyter Notebook: https://nbviewer.org/github/simranbassan/HR-Data-Cleaning-Project/tree/main/
 ## Dataset
 - 1,020 employee records
 - 12 columns
