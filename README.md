@@ -32,9 +32,10 @@ This is a beginner data cleaning project using Python and pandas to prepare an H
 - All joining dates were successfully converted.
 
 ## Files
-- `HR_data_cleaning_Fixed.ipynb` – documented cleaning process and analysis.
+- `HR_data_cleaning_process.ipynb` – documented cleaning process and analysis.
 - `Messy_Employee_dataset.csv` – original dataset.
 - `Cleaned_Employee_Dataset.csv` – cleaned dataset.
+- 'HR Data Collection and Preparation Report'
 
 ## Conclusion
 This project helped me practise data inspection, cleaning, validation and documentation using Python. It also helped me understand why data should not be modified without a reliable basis.
