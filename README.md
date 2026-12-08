@@ -12,7 +12,7 @@ The first project focuses on understanding the raw dataset and preparing it for 
 ### Week 2 — Statistical Analysis and Trend Identification
 The second project uses the cleaned dataset to calculate descriptive statistics, create visualisations, examine hiring trends and run statistical tests. The notebook includes explanations of the methods and their limitations.
 
-[Open the statistical-analysis project](%20statistical-analysis/README.md)
+[Open the statistical-analysis project](statistical-analysis/README.md)
 
 ## Tools used
 - Python
@@ -31,7 +31,7 @@ HR-DATA-ANALYTICS-PROJECTS/
 │   ├── Messy_Employee_dataset.csv
 │   ├── Cleaned_Employee_Dataset.csv
 │   └── HR Data Collection and Preparation Report (2).docx
-└──  statistical-analysis/
+└── statistical-analysis/
     ├── README.md
     ├── HR_Week2_Statistical_Analysis.ipynb
     ├── HR_Analysis_Output.xlsx
