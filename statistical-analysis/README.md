@@ -5,7 +5,7 @@ Statistical analysis of the cleaned employee dataset from Week 1 (1,020 employee
 ## Files
 | File | Description |
 |---|---|
-| `HR_Week2_Statistical_Analysis_Improved.ipynb` | Main report: code, charts, tables and written interpretations |
+| `HR_Week2_Statistical_Analysis.ipynb` | Main report: code, charts, tables and written interpretations |
 | `HR_Analysis_Output.xlsx` | Exported analysis file: descriptive stats, group summaries, hiring trend, test results, analyzed data |
 | `Cleaned_Employee_Dataset.csv` | Input dataset (Week 1 output) |
 | `requirements.txt` | Python libraries needed to rerun the notebook |
