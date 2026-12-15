@@ -41,3 +41,7 @@ HR-DATA-ANALYTICS-PROJECTS/
 
 ## Note
 This is a learning project using an employee dataset. The analysis is exploratory, and statistical results should be interpreted with the dataset's limitations in mind. The README files inside each project explain the workflow, findings and reproduction steps in more detail.
+
+## Week 3 — Data Visualization & Reporting
+
+The Week 3 dashboard, commented Python notebook, report and reproduction instructions are available in the [week-3-visualization folder](week-3-visualization/).
