@@ -1,0 +1,25 @@
+{
+  "target": "Inactive=1 (proxy), Active=0; Pending excluded",
+  "features": [
+    "Age",
+    "Salary",
+    "Department",
+    "Region",
+    "Performance_Score",
+    "Remote_Work",
+    "Join_Year",
+    "Join_Month"
+  ],
+  "excluded": [
+    "Employee_ID",
+    "First_Name",
+    "Last_Name",
+    "Email",
+    "Phone",
+    "Status"
+  ],
+  "split": "80/20 stratified; random_state=42",
+  "validation": "5-fold StratifiedKFold on training data",
+  "selected_model": "Decision Tree",
+  "warning": "Learning exercise only; not a validated employee attrition prediction tool."
+}
